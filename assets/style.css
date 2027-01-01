@@ -84,6 +84,9 @@ h1, h2, h3 { line-height: 1.5; text-wrap: pretty; }
 .body .toc p { margin: 0; font: 700 1rem/1.9 var(--sans); }
 .body .toc ol { margin: .4rem 0 0; }
 .body .toc li { margin: .25rem 0; }
+.body .toc.plain ol { padding-left: 0; list-style: none; }
+.body .reviews { margin: 1.5rem 0; padding: 1.1rem 1.4rem 1.1rem 2.4rem; border: 1px solid #cfd3da; background: var(--tint); }
+.body .reviews li { margin: .3rem 0; }
 .sample { margin: 1.5rem 0; padding: 1.1rem 1.4rem; background: var(--tint); font-size: .93rem; line-height: 1.85; }
 .body .sample ol { margin: 0; }
 .body .sample li { margin: .55rem 0; }
