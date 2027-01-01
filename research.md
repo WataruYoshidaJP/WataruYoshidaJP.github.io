@@ -5,7 +5,7 @@ permalink: /research/
 
 2026年12月時点の研究業績です。最新の情報は[researchmap](https://researchmap.jp/w_yoshida)をご覧ください。
 
-You can download my CV [here](/wp-content/uploads/2024/03/Wataru_Yoshida_CVJanuary2024.pdf).
+You can download my CV [here](/files/Wataru_Yoshida_CV.pdf).
 
 ## 論文
 
