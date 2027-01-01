@@ -1,3 +1,4 @@
-{%- comment -%} 書影。isbn があれば Open Library の画像を表示し、なければ書名と著者名の枠を出す {%- endcomment -%}
-{%- if include.isbn -%}<a href="{{ include.url }}" class="book-cover"><img src="https://covers.openlibrary.org/b/isbn/{{ include.isbn }}-M.jpg" alt="{{ include.title }} の書影" width="180" height="{{ include.height }}" loading="lazy"></a>
+{%- comment -%} 書影。src は画像のURL、isbn は Open Library の画像。どちらもなければ書名と著者名の枠を出す {%- endcomment -%}
+{%- if include.isbn -%}{%- assign src = 'https://covers.openlibrary.org/b/isbn/' | append: include.isbn | append: '-M.jpg' -%}{%- else -%}{%- assign src = include.src -%}{%- endif -%}
+{%- if src -%}<a href="{{ include.url }}" class="book-cover"><img src="{{ src }}" alt="{{ include.title }} の書影" width="180" height="{{ include.height }}" loading="lazy"></a>
 {%- else -%}<a href="{{ include.url }}" class="book-cover text"><span>{{ include.title }}</span><span>{{ include.author }}</span></a>{%- endif %}
