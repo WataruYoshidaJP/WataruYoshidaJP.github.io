@@ -6,7 +6,7 @@
 
 | 変えたいもの | 編集するファイル |
 | --- | --- |
-| トップページの紹介文 | `index.md` |
+| トップページのリンク | `index.md`（見出しは `_layouts/home.html`） |
 | プロフィール | `profile.md` |
 | 研究業績 | `research.md` |
 | CV（PDF） | `_cv/cv.html` を直し、`node _cv/build.js` でPDFを作る |

@@ -24,9 +24,12 @@ h1, h2, h3 { font-family: var(--serif); line-height: 1.5; text-wrap: pretty; }
 .bar nav a:hover { border-color: var(--line); }
 .bar nav a[aria-current] { border-color: #d9a21b; }
 
-.hero { min-height: min(68vh, 36rem); display: grid; place-items: center; padding: 2rem; background: linear-gradient(rgb(0 0 0 / .45), rgb(0 0 0 / .45)), #333 url("/assets/hero.jpg") center / cover; }
-.hero h1 { margin: 0; color: #fff; font: 700 clamp(2.2rem, 6vw, 3.5rem)/1.2 var(--sans); text-align: center; }
-.intro { max-width: 52rem; margin: auto; padding: 3.5rem 1.5rem 1rem; text-align: center; text-wrap: pretty; }
+.top { max-width: 46rem; margin: auto; padding: 4rem 1.5rem 1rem; display: grid; grid-template-columns: 15rem 1fr; gap: 2.5rem; align-items: center; }
+.top img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; }
+.top h1 { margin: 0 0 1rem; font-size: 1.35rem; }
+.top h1 span { white-space: nowrap; }
+.top p { margin: 0; }
+.top p a { margin-right: 1.25rem; white-space: nowrap; }
 
 .column { max-width: 46rem; margin: auto; padding: 3rem 1.5rem 5rem; }
 .column h1 { font-size: 1.85rem; margin: 0 0 2rem; }
@@ -62,6 +65,16 @@ h1, h2, h3 { font-family: var(--serif); line-height: 1.5; text-wrap: pretty; }
 .timeline td:first-child { white-space: nowrap; padding-right: 0; width: 9.5em; }
 .body blockquote { margin: 1.5rem 0; padding: .1rem 0 .1rem 1.25rem; border-left: 1px solid #b9bec8; font-size: .9rem; color: #474d59; }
 .cover { display: block; width: 150px; height: auto; margin: .75rem 0; }
+.body .book { display: flex; align-items: flex-start; gap: 1.5rem; margin: 3rem 0 1.25rem; }
+.book > div { min-width: 0; }
+.body .book h3 { margin: 0 0 .3rem; }
+.body .book .by { margin: 0 0 .7rem; font-size: .85rem; line-height: 1.7; color: var(--sub); }
+.body .book .box { margin: 0; padding: 0; background: none; font-size: .9rem; line-height: 1.8; color: #474d59; }
+.body .book > p { flex: none; width: 112px; margin: 0; }
+.book-cover img { display: block; width: 100%; height: auto; outline: 1px solid #e3e6ea; }
+.book-cover.text { display: flex; flex-direction: column; justify-content: space-between; aspect-ratio: 2 / 3; padding: .6rem .55rem; border: 1px solid #cfd3da; background: var(--tint); color: #474d59; font: 600 .68rem/1.45 var(--serif); text-decoration: none; }
+.book-cover.text span + span { font: 400 .58rem/1.4 var(--sans); color: var(--sub); }
+.body .credit { margin-top: 3rem; font-size: .8rem; color: var(--sub); }
 .link-card { display: block; margin: 1.5rem 0; padding: .9rem 1.25rem; border: 1px solid var(--line); border-radius: 6px; text-decoration: none; line-height: 1.7; }
 .link-card:hover { background: var(--tint); }
 .link-card-title { display: block; font-weight: 600; }
@@ -93,12 +106,18 @@ h1, h2, h3 { font-family: var(--serif); line-height: 1.5; text-wrap: pretty; }
 .site-footer p { margin: 1rem 0 0; }
 
 @media (max-width: 40rem) {
-  .hero { min-height: 56vh; background-image: linear-gradient(rgb(0 0 0 / .45), rgb(0 0 0 / .45)), url("/assets/hero-small.jpg"); }
+  .top { grid-template-columns: 1fr; gap: 1.5rem; padding: 0 0 .5rem; }
+  .top img { aspect-ratio: 16 / 10; }
+  .top > div { padding: 0 1.1rem; }
+  .top h1 { font-size: 1.2rem; }
   .bar { padding: .9rem 1rem .6rem; }
   .bar nav { width: 100%; gap: 0 .7rem; }
   .bar nav a { font-size: .82rem; }
   .column { padding: 2.25rem 1.1rem 4rem; }
   .column h1 { font-size: 1.5rem; }
-  .intro { padding: 2.5rem 1.1rem .5rem; }
   .body ul:not([class]), .body ol { padding-left: 1.3rem; }
+  .body .book { gap: 1rem; }
+  .body .book > p { width: 84px; }
+  .book-cover.text { padding: .4rem; font-size: .56rem; }
+  .book-cover.text span + span { font-size: .5rem; }
 }
