@@ -1,10 +1,11 @@
 ---
 title: プロフィール
 permalink: /profile/
+hide_title: true
 ---
 
 <div class="profile-card">
-  <p class="name">吉田航<span lang="en">Wataru Yoshida</span></p>
+  <h1 class="name">吉田航<span lang="en">Wataru Yoshida</span></h1>
   <p class="profile-links"><a href="https://researchmap.jp/w_yoshida">researchmap</a> <a href="https://scholar.google.co.jp/citations?user=aHHzHhgAAAAJ&amp;hl=ja">Google Scholar</a> <a href="https://orcid.org/0009-0005-0206-3253">ORCID</a></p>
   <dl>
     <div><dt>生まれ</dt><dd>1993年　山口県</dd></div>
