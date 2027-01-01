@@ -1,0 +1,9 @@
+---
+layout: default
+---
+<main class="column">
+  <h1>{{ page.title }}</h1>
+  <div class="body page-{{ page.url | replace: '/', '' }}">
+{{ content }}
+  </div>
+</main>

@@ -1,3 +1,29 @@
-theme: jekyll-theme-cayman
-title: WATARU YOSHIDA
-google_analytics: [267787510]
+# サイト全体の設定
+title: Wataru Yoshida
+author: 吉田航
+description: 吉田航（Wataru Yoshida）のWebページです。国内大企業の新卒採用行動を、計量分析を用いて研究しています。
+url: https://wataruyoshidajp.github.io
+lang: ja
+timezone: Asia/Tokyo
+
+# 記事のURLは旧サイト（WordPress）と同じ形にしている
+permalink: /:year/:month/:title/
+
+# 引用符や「...」を自動で別の記号に置きかえない
+kramdown:
+  smart_quotes: [apos, apos, quot, quot]
+  typographic_symbols: { hellip: "...", mdash: "---", ndash: "--" }
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+defaults:
+  - scope: { path: "", type: pages }
+    values: { layout: page }
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+
+exclude:
+  - README.md
