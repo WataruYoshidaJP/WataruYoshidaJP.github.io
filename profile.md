@@ -3,15 +3,18 @@ title: プロフィール
 permalink: /profile/
 ---
 
-Wataru Yoshida / 吉田航
-
-1993年 山口県生まれ<br>yoshida-wataru\[\*\]ipss.go.jp　\[\*\]→@
-
-※以下の情報は2026年12月時点
+<div class="profile-card">
+  <p class="name">吉田航<span lang="en">Wataru Yoshida</span></p>
+  <dl>
+    <div><dt>生まれ</dt><dd>1993年　山口県</dd></div>
+    <div><dt>メール</dt><dd>yoshida-wataru[*]ipss.go.jp<small>[*]を@に置きかえてください</small></dd></div>
+  </dl>
+  <p class="as-of">2026年12月時点の情報です</p>
+</div>
 
 ## 所属
 
-国立社会保障・人口問題研究所　人口動向研究部　研究員
+[国立社会保障・人口問題研究所](https://www.ipss.go.jp/)　人口動向研究部　研究員
 
 ## 学歴
 
@@ -24,8 +27,8 @@ Wataru Yoshida / 吉田航
 
 ## 経歴
 
--   2024年7月〜2024年11月　インディアナ大学ブルーミントン校 ハミルトンルーガー・グローバル国際研究学部 東アジア研究センター 客員研究員
--   2024年4月〜2024年6月　ユトレヒト大学 社会学部 客員研究員
+-   2024年7月〜2024年11月　[インディアナ大学ブルーミントン校 ハミルトンルーガー・グローバル国際研究学部](https://hamiltonlugar.indiana.edu/) [東アジア研究センター](https://easc.indiana.edu/) 客員研究員
+-   2024年4月〜2024年6月　[ユトレヒト大学 社会学部](https://www.uu.nl/en/organisation/sociology) 客員研究員
 -   2020年4月〜2022年3月　労働政策研究・研修機構キャリア支援部門　アシスタントフェロー<br>　主に「職業情報提供サイト（[日本版O-NET](https://shigoto.mhlw.go.jp/User/)）」に関わる業務の補助を行っていました。
 -   2019年4月〜2022年3月　日本学術振興会特別研究員（DC1）<br>　「[学校世界と職業世界の接続点：大卒労働市場における企業の採用に関する実証的研究](https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-19J22898/)」
 -   2018年1月〜2020年9月　東京財団政策研究所CSR研究プロジェクト　RA<br>　主に「[CSR企業調査](https://www.tkfd.or.jp/research/detail.php?id=3286)」や「[CSR白書](https://www.tkfd.or.jp/research/detail.php?id=3617)」に関わる業務の補助を行っていました。

@@ -9,7 +9,7 @@
 | トップページの紹介文 | `index.md` |
 | プロフィール | `profile.md` |
 | 研究業績 | `research.md` |
-| 講演スライドの一覧 | `_data/slides.yml` |
+| 発表資料の一覧 | `_data/slides.yml` |
 | 記事 | `_posts` フォルダ |
 | 色や文字の大きさ | `assets/style.css` |
 
