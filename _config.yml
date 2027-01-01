@@ -6,6 +6,9 @@ url: https://wataruyoshidajp.github.io
 lang: ja
 timezone: Asia/Tokyo
 
+# Google アナリティクスの測定ID（旧サイトと同じ）。この行を消すとアクセス解析が止まる
+ga_id: G-597SZVZLV5
+
 # 記事のURLは旧サイト（WordPress）と同じ形にしている
 permalink: /:year/:month/:title/
 

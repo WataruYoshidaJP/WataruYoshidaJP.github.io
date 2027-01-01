@@ -8,6 +8,7 @@
   {% feed_meta %}
   <link rel="icon" href="/assets/icon.png">
   <link rel="stylesheet" href="/assets/style.css?v={{ site.time | date: '%s' }}">
+  {% include analytics.html %}
 </head>
 <body>
   <header class="site-header">
@@ -23,7 +24,7 @@
   <footer class="site-footer">
     <nav aria-label="フッターメニュー">
       {% for item in site.data.nav %}<a href="{{ item.url }}">{{ item.title }}</a>
-      {% endfor %}
+      {% endfor %}<a href="/privacy/">アクセス解析について</a>
     </nav>
     <p>© {{ site.author }} / {{ site.title }}</p>
   </footer>
