@@ -6,7 +6,15 @@ category: 研究
 
 先月末に『21世紀の産業・労働社会学―「働く人間」へのアプローチ』が発売されました。
 
-{% include link-card.html url="https://www.amazon.co.jp/dp/4779516072?tag=wy0d-22" title="21世紀の産業・労働社会学：「働く人間」へのアプローチ" text="松永伸太朗・園田薫・中川宗人編著" %}
+<div class="book" markdown="1">
+{% include book-cover.html url="https://www.amazon.co.jp/dp/4779516072?tag=wy0d-22" title="21世紀の産業・労働社会学" src="/files/covers/sangyo-rodo-shakaigaku.jpg" height="263" %}
+<div markdown="1">
+### [21世紀の産業・労働社会学：「働く人間」へのアプローチ](https://www.amazon.co.jp/dp/4779516072?tag=wy0d-22)
+
+松永伸太朗・園田薫・中川宗人 編著　ナカニシヤ出版
+{: .by}
+</div>
+</div>
 
 私は1章「**企業データの計量分析からみる新卒採用のジェンダー不平等―WLB施策と企業の経営状況との関連から**」を寄稿しています。企業のワークライフバランス（WLB）施策と女性採用の関連が、経営状況に応じてどのように変化するかを検討しています。<br>[既発表論文](https://doi.org/10.4057/jsr.71.314)をもとに、一定の加筆・修正を加えた論考です。とくに5節・6節は、論文掲載後にいただいたコメントを踏まえ、考えを進めた部分を大幅に加筆しました。
 

@@ -57,7 +57,8 @@ h1, h2, h3 { font-family: var(--serif); line-height: 1.5; text-wrap: pretty; }
 .body li > ul, .body li > ol { margin: .4rem 0; }
 .body li > p { margin: .4rem 0; }
 .body hr { border: 0; border-top: 1px solid var(--line); margin: 2.5rem 0; }
-.body hr + h2 { margin-top: 2.5rem; }
+.body hr:has(+ h2) { display: none; }
+.body hr + h2 { margin-top: 3.5rem; }
 .body em { font-style: italic; }
 .body .box { background: var(--tint); padding: 1rem 1.25rem; font-size: .93rem; }
 .body .timeline { width: 100%; border-collapse: collapse; background: var(--tint); font-size: .93rem; line-height: 1.7; margin: 1.25rem 0; }
@@ -75,10 +76,18 @@ h1, h2, h3 { font-family: var(--serif); line-height: 1.5; text-wrap: pretty; }
 .book-cover.text { display: flex; flex-direction: column; justify-content: space-between; aspect-ratio: 2 / 3; padding: .6rem .55rem; border: 1px solid #cfd3da; background: var(--tint); color: #474d59; font: 600 .68rem/1.45 var(--serif); text-decoration: none; }
 .book-cover.text span + span { font: 400 .58rem/1.4 var(--sans); color: var(--sub); }
 .body .credit { margin-top: 3rem; font-size: .8rem; color: var(--sub); }
-.link-card { display: block; margin: 1.5rem 0; padding: .9rem 1.25rem; border: 1px solid var(--line); border-radius: 6px; text-decoration: none; line-height: 1.7; }
+.body .book h4 { margin: 0 0 .3rem; font: 700 1.12rem/1.5 var(--serif); }
+.body .refs { padding: 1rem 1.25rem 1rem 2.4rem; background: var(--tint); font-size: .93rem; }
+.notes > ul > li { margin: 1.1rem 0; }
+.notes li > ul { padding-left: 1.3rem; font-size: .94rem; line-height: 1.85; color: #474d59; }
+.notes li > ul ul { font-size: 1em; }
+.link-card { display: flex; align-items: center; gap: 1.1rem; margin: 1.5rem 0; padding: .8rem; border: 1px solid var(--line); text-decoration: none; line-height: 1.7; }
 .link-card:hover { background: var(--tint); }
-.link-card-title { display: block; font-weight: 600; }
-.link-card-text { display: block; font-size: .87rem; color: var(--sub); }
+.link-card img { flex: none; width: 160px; height: 96px; object-fit: cover; border: 1px solid var(--line); }
+.link-card-body { min-width: 0; padding: .1rem .3rem; }
+.link-card-title { display: block; font-weight: 600; line-height: 1.6; }
+.link-card-text { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; font-size: .85rem; color: var(--sub); }
+.link-card-host { display: block; font-size: .78rem; color: var(--sub); }
 
 .profile-card { padding-bottom: 1.5rem; }
 .body .profile-card p { margin: 0; }
@@ -120,4 +129,6 @@ h1, h2, h3 { font-family: var(--serif); line-height: 1.5; text-wrap: pretty; }
   .body .book > p { width: 84px; }
   .book-cover.text { padding: .4rem; font-size: .56rem; }
   .book-cover.text span + span { font-size: .5rem; }
+  .link-card { gap: .7rem; padding: .6rem; }
+  .link-card img { width: 96px; height: 72px; }
 }
