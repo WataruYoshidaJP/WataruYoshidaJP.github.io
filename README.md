@@ -36,3 +36,7 @@ category: 研究
 `files` フォルダにアップロードし、本文に `[SLIDES](/files/ファイル名.pdf)` のように書くとリンクになります。
 
 `wp-content/uploads` は、旧サイト（WordPress）のPDFと画像を以前と同じURLで置いているフォルダです。
+
+## アクセス解析
+
+Google アナリティクスの測定IDは `_config.yml` の `ga_id` に書いてあります。この行を消すと、計測が止まります。計測についての説明は `privacy.md` にあります。
