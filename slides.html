@@ -1,0 +1,14 @@
+---
+title: 講演スライド
+permalink: /slides/
+---
+<p>2024年以前の発表資料は<a href="/research/">研究業績</a>の「学会発表」からご覧いただけます。</p>
+<ul class="slide-list">
+  {% for s in site.data.slides %}<li>
+    <p class="meta"><time datetime="{{ s.date }}">{{ s.date | date: '%Y年%-m月%-d日' }}</time></p>
+    <h2><a href="{{ s.url }}">{{ s.title }}</a></h2>
+    {% if s.subtitle %}<p class="subtitle">{{ s.subtitle }}</p>{% endif %}
+    <p class="event">{{ s.author }}<br>{{ s.event }}</p>
+  </li>
+  {% endfor %}
+</ul>
