@@ -30,7 +30,7 @@ category: 研究
 
 現在執筆中の博論でも、イントロの初稿はこの本を見ながら書きました。
 
-### *Writing Your Dissertation in Fifteen Minutes a Day*
+### *[Writing Your Dissertation in Fifteen Minutes a Day](https://us.macmillan.com/books/9780805048919/writingyourdissertationinfifteenminutesaday/)*
 
 博士課程全般にかかわる話題がコンパクトにまとめられています。主なテーマは博士論文の執筆ですが、主査と論文委員会の選定（第2章）、外部／内部から博論執筆を阻害する要因（第6章）など、他のトピックについての議論も充実しています。
 {: .box}
