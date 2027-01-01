@@ -10,6 +10,7 @@
 | プロフィール | `profile.md` |
 | 研究業績 | `research.md` |
 | 発表資料の一覧 | `_data/slides.yml` |
+| CV（PDF） | `_cv/cv.html` を直し、`node _cv/build.js` でPDFを作る |
 | 記事 | `_posts` フォルダ |
 | 色や文字の大きさ | `assets/style.css` |
 
