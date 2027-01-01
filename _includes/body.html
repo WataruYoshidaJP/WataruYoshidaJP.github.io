@@ -1,0 +1,5 @@
+{%- comment -%} 外部サイトとPDFなどのファイルは別タブ、サイト内のページは同じタブで開く {%- endcomment -%}
+{%- assign tab = '<a target="_blank" rel="noopener" href="' -%}
+{%- assign tab_files = tab | append: '/files/' -%}
+{%- assign tab_uploads = tab | append: '/wp-content/' -%}
+{{ content | replace: '<a href="http', '<a target="_blank" rel="noopener" href="http' | replace: '<a href="/files/', tab_files | replace: '<a href="/wp-content/', tab_uploads }}

@@ -1,5 +1,4 @@
 - { title: トップ, url: / }
 - { title: プロフィール, url: /profile/ }
 - { title: 研究業績, url: /research/ }
-- { title: 発表資料, url: /slides/ }
 - { title: 記事, url: /posts/ }
