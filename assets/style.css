@@ -37,11 +37,11 @@ h1, h2, h3 { font-family: var(--serif); line-height: 1.5; text-wrap: pretty; }
 .category { margin-left: 1rem; color: var(--gold); }
 .post-list, .slide-list { list-style: none; margin: 0; padding: 0; }
 .post-list li, .slide-list li { padding: 1.5rem 0; border-bottom: 1px solid var(--line); }
-.post-list h3, .slide-list h2, .body .slide-list h2 { font-size: 1.15rem; margin: .2rem 0; padding: 0; border: 0; }
+.post-list h3, .body .post-list h3, .body .slide-list h2 { font-size: 1.15rem; margin: .2rem 0; padding: 0; border: 0; }
 .post-list h3 a, .slide-list h2 a { text-decoration: none; }
 .post-list h3 a:hover, .slide-list h2 a:hover { text-decoration: underline; }
 .excerpt, .event { margin: 0; font-size: .9rem; line-height: 1.8; color: var(--sub); }
-.body .subtitle, .body .event, .body .meta { margin: 0; }
+.body .subtitle, .body .excerpt, .body .event, .body .meta { margin: 0; }
 
 .body > :first-child { margin-top: 0; }
 .body h2 { font-size: 1.4rem; margin: 3.5rem 0 1.25rem; padding-bottom: .4rem; border-bottom: 1px solid var(--line); }
