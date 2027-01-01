@@ -67,6 +67,18 @@ h1, h2, h3 { font-family: var(--serif); line-height: 1.5; text-wrap: pretty; }
 .link-card-title { display: block; font-weight: 600; }
 .link-card-text { display: block; font-size: .87rem; color: var(--sub); }
 
+.profile-card { padding-bottom: 1.5rem; }
+.body .profile-card p { margin: 0; }
+.body .profile-card .name { font: 700 1.9rem/1.4 var(--serif); }
+.profile-card .name span { margin-left: 1rem; font: 400 1.05rem/1.4 var(--sans); color: var(--sub); white-space: nowrap; }
+.profile-card dl { margin: 1.25rem 0; }
+.profile-card dl div { display: flex; gap: 1.5rem; padding: .55rem 0; border-top: 1px solid var(--line); }
+.profile-card dl div:last-child { border-bottom: 1px solid var(--line); }
+.profile-card dt { flex: 0 0 4em; font-size: .9rem; line-height: 2.1; color: var(--sub); }
+.profile-card dd { margin: 0; }
+.profile-card small { display: block; font-size: .8rem; line-height: 1.6; color: var(--sub); }
+.body .profile-card .as-of { font-size: .85rem; color: var(--sub); text-align: right; }
+
 .post-nav { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--line); font-size: .9rem; line-height: 1.6; }
 .post-nav a { text-decoration: none; }
 .post-nav a:hover { text-decoration: underline; }
