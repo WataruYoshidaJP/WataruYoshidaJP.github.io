@@ -1,5 +1,5 @@
 <li>
-  <p class="meta"><time datetime="{{ include.post.date | date: '%Y-%m-%d' }}">{{ include.post.date | date: '%Y年%-m月%-d日' }}</time><span class="category">{{ include.post.category }}</span></p>
+  <p class="meta"><time datetime="{{ include.post.date | date: '%Y-%m-%d' }}">{{ include.post.date | date: '%Y年%-m月%-d日' }}</time><span class="category" data-category="{{ include.post.category }}">{{ include.post.category }}</span></p>
   <h3><a href="{{ include.post.url }}">{{ include.post.title }}</a></h3>
   <p class="excerpt">{{ include.post.excerpt | strip_html | strip | truncate: 90, "…" }}</p>
 </li>
