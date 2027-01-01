@@ -10,7 +10,7 @@ permalink: /profile/
     <div><dt>生まれ</dt><dd>1993年　山口県</dd></div>
     <div><dt>メール</dt><dd>yoshida-wataru[*]ipss.go.jp<small>[*]を@に置きかえてください</small></dd></div>
   </dl>
-  <p class="as-of">2026年12月時点の情報です</p>
+  <p class="as-of">2026年12月時点の情報</p>
 </div>
 
 ## 所属
