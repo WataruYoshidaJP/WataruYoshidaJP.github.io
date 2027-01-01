@@ -1,0 +1,11 @@
+{%- comment -%} 目次。本文の大見出し（##）から自動で作り、最初の大見出しの前に置く {%- endcomment -%}
+{%- assign parts = include.html | split: '<h2 id="' -%}
+{{ parts[0] }}
+<nav class="toc" aria-label="目次">
+  <p>目次</p>
+  <ol>
+    {% for part in parts offset: 1 %}{% assign id = part | split: '"' | first %}{% assign rest = part | split: '</h2>' | first %}{% assign head = '<h2 id="' | append: rest | strip_html %}<li><a href="#{{ id }}">{{ head }}</a></li>
+    {% endfor %}
+  </ol>
+</nav>
+{% for part in parts offset: 1 %}<h2 id="{{ part }}{% endfor %}
