@@ -34,22 +34,22 @@ Wataru Yoshida / 吉田航
 
 非常勤講師（現在）
 
--   2027年1月 - 現在　人的資源管理論Ⅱ（法政大学）
--   2026年9月 - 現在　上級計量社会学（大学院）（学習院大学）
--   2026年7月 - 現在　人的資源管理論Ⅰ（法政大学）
--   2026年4月 - 現在　労務管理特論（一橋大学）
--   2026年4月 - 現在　人材マネジメント（一橋大学）
+-   2027年1月 - 現在　[人的資源管理論Ⅱ](<https://syllabus.hosei.ac.jp/web/preview.php?no_id=2624794&nendo=2026&gakubueng=TKS&t_mode=sp&radd=>)（法政大学）
+-   2026年9月 - 現在　[上級計量社会学（大学院）](<https://g-port.univ.gakushuin.ac.jp/campusweb_gk/slbssbdr.do?value(risyunen)=2026&value(semekikn)=1&value(kougicd)=M510216101&value(crclumcd)=1512026000>)（学習院大学）
+-   2026年7月 - 現在　[人的資源管理論Ⅰ](<https://syllabus.hosei.ac.jp/web/preview.php?no_id=2602732&nendo=2026&gakubueng=TKS&t_mode=sp&radd=>)（法政大学）
+-   2026年4月 - 現在　[労務管理特論](<https://syllabus.cels.hit-u.ac.jp/hit_syllabus/2026/1A0201/1A0201_2BE50901_ja_JP.html>)（一橋大学）
+-   2026年4月 - 現在　[人材マネジメント](<https://syllabus.cels.hit-u.ac.jp/hit_syllabus/2026/01/01_1BB30101_ja_JP.html>)（一橋大学）
 
 非常勤講師（過去）
 
--   2025年4月 - 2025年9月　社会学特殊講義A（専修大学）
--   2023年4月 - 2023年9月　専門演習１（立教大学）<br>　計量分析を用いた社会学文献の講読
+-   2025年4月 - 2025年9月　[社会学特殊講義A](<https://syllabus.acc.senshu-u.ac.jp/syllsenshu/slbssbdr.do?value(risyunen)=2025&value(semekikn)=1&value(kougicd)=35168&value(crclumcd)=>)（専修大学）<br>　新卒採用に関する社会学研究の概要
+-   2023年4月 - 2023年9月　[専門演習１](<https://sy.rikkyo.ac.jp/web/preview.php?nendo=2023&t_mode=sp&template=t1&no_id=2302025&gakubu_id=5>)（立教大学）<br>　計量分析を用いた社会学文献の講読
 -   2022年9月 - 2023年3月　マスコミデータ解析実習Ⅱ（成城大学）<br>　SPSSを用いたデータ分析実習
 
 ## 受賞
 
--   2025年10月　労働政策研究・研修機構　第48回労働関係図書優秀賞（『新卒採用と不平等の社会学：組織の計量分析が映すそのメカニズム』）
--   2024年4月　東京大学　第五回而立賞
+-   2025年10月　労働政策研究・研修機構　第48回[労働関係図書優秀賞](<https://www.jil.go.jp/award/bn/2025/index.html>)（『新卒採用と不平等の社会学：組織の計量分析が映すそのメカニズム』）
+-   2024年4月　東京大学　第五回[而立賞](<https://www.u-tokyo.ac.jp/ja/research/systems-data/n03_kankojosei.html>)
 -   2024年3月　2023年度 SSJデータアーカイブ　[優秀論文](https://csrda.iss.u-tokyo.ac.jp/infrastructure/prize/prize-access/)
 -   2022年8月　数理社会学会　[論文賞](https://www.jams-sociology.org/?page_id=54)
 -   2021年12月　程ヶ谷基金 男女共同参画・少子化関連顕彰事業 [優秀賞](https://hodogaya-foundation.or.jp/doc/2021/%E7%94%B7%E5%A5%B3%E5%85%B1%E5%90%8C%E5%8F%82%E7%94%BB%E3%83%BB%E5%B0%91%E5%AD%90%E5%8C%96_%E9%A1%95%E5%BD%B0%E7%B5%90%E6%9E%9C_2021.pdf)（論文部門）
