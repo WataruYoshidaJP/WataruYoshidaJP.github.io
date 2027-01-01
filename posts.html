@@ -1,0 +1,7 @@
+---
+title: 記事
+permalink: /posts/
+---
+<ul class="post-list">
+  {% for post in site.posts %}{% include post-item.html post=post %}{% endfor %}
+</ul>

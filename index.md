@@ -1,10 +1,9 @@
 ---
-layout: default
+layout: home
 ---
 
-吉田航のWebページです。
+Wataru Yoshida / 吉田航 のWebページです。
 
-国内大企業の採用行動を研究しています。企業調査データの計量分析から、「企業内のさまざまな施策・慣行は、採用行動にどのような効果をもたらすのか」「景気や社会状況の変化は、企業の採用実績にいかなる影響を及ぼすのか」などの問いに取り組んでいます。
+国内大企業の新卒採用行動を、計量分析を用いて研究しています。<br>最近では、ワークライフバランスや管理職、企業の社会的責任（CSR）といったトピックも扱っています。
 
-詳しいプロフィールは[こちら](./profile)  
-[researchmap](https://researchmap.jp/w_yoshida)
+researchmapは[こちら](https://researchmap.jp/w_yoshida)
