@@ -1,0 +1,16 @@
+---
+layout: default
+---
+<main>
+  <div class="hero"><h1>{{ site.title }}</h1></div>
+  <div class="intro">
+{{ content }}
+  </div>
+  <section class="column recent">
+    <h2>最近の投稿</h2>
+    <ul class="post-list">
+      {% for post in site.posts limit: 3 %}{% include post-item.html post=post %}{% endfor %}
+    </ul>
+    <p class="more"><a href="/posts/">すべての記事を見る</a></p>
+  </section>
+</main>

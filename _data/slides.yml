@@ -1,0 +1,78 @@
+# 講演スライドの一覧。上から新しい順に並べる。
+# 追加するときは、下の6行のかたまりをコピーして先頭に貼り、中身を書きかえる。
+- title: ダイバーシティ・マネジメントをめぐる論理と実践
+  subtitle:
+  author: 吉田航
+  event: 第98回日本社会学会大会（一橋大学）
+  date: 2025-11-15
+  url: https://wataruyoshida.quarto.pub/2025jss/
+
+- title: 新卒採用の「けもの道」再考
+  subtitle: 選抜度に基づく大学間差異に着目して
+  author: 吉田航
+  event: 日本教育社会学会第77回大会（大阪大学）
+  date: 2025-11-09
+  url: https://wataruyoshida.quarto.pub/jses2025/
+
+- title: 日本企業におけるダイバーシティ施策導入とその効果
+  subtitle:
+  author: 吉田航
+  event: 広島大学大学院人間社会科学研究科セミナー（広島大学）
+  date: 2025-10-04
+  url: https://wataruyoshida.quarto.pub/2025hiroshimaseminar/
+
+- title: 書籍の概要と書評リプライ
+  subtitle:
+  author: 吉田航
+  event: 『新卒採用と不平等の社会学』合評会
+  date: 2025-09-08
+  url: https://wataruyoshida.quarto.pub/202509bookreview/
+
+- title: A Hidden Glass Ceiling?
+  subtitle: Gender Inequality among Board Members in Japanese Companies
+  author: Wataru Yoshida and Fumiya Uchikoshi
+  event: 2025 Research on East Asian Demography and Inequality (Yonsei University)
+  date: 2025-07-18
+  url: https://wataruyoshida.quarto.pub/2025readi/
+
+- title: Cursory Screening?
+  subtitle: Hiring Criteria and Time for Evaluation in Japanese Firms
+  author: Wataru Yoshida and Kohei Toyonaga
+  event: The 2025 Society for the Advancement of Socio-Economics (SASE) Annual Meeting (Palais des Congrès, Montréal)
+  date: 2025-07-11
+  url: https://wataruyoshida.quarto.pub/sase2025/
+
+- title: Remaining Gender Inequality in New Graduate Hiring
+  subtitle:
+  author: Wataru Yoshida
+  event: GLP Student Event (Hitotsubashi University)
+  date: 2025-07-04
+  url: https://wataruyoshida.quarto.pub/2025hitotsubashiseminar/
+
+- title: 日本企業におけるフレキシブル施策導入の規定要因
+  subtitle: 制度的同型化に着目して
+  author: 吉田航
+  event: 組織学会2025年度研究発表大会（九州大学）
+  date: 2025-06-22
+  url: https://wataruyoshida.quarto.pub/aaos2025/
+
+- title: 出生率の低下は日本の男女間賃金格差縮小を説明するか？
+  subtitle:
+  author: 吉田航
+  event: 第77回日本人口学会大会（福岡大学）
+  date: 2025-06-08
+  url: https://wataruyoshida.quarto.pub/paoj2025/
+
+- title: なぜ本を書くのか どのように本を書いたのか
+  subtitle: 『新卒採用と不平等の社会学』の執筆を終えて
+  author: 吉田航
+  event: 書籍出版に関する研究会（明治学院大学）
+  date: 2025-05-31
+  url: https://wataruyoshida.quarto.pub/202505bookseminar/
+
+- title: 不平等研究に対する組織的アプローチの意義
+  subtitle:
+  author: 吉田航
+  event: 第78回数理社会学会大会（青山学院大学）
+  date: 2025-03-14
+  url: https://wataruyoshida.quarto.pub/202503jams/
