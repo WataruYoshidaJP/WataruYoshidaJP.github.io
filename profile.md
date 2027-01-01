@@ -5,6 +5,7 @@ permalink: /profile/
 
 <div class="profile-card">
   <p class="name">吉田航<span lang="en">Wataru Yoshida</span></p>
+  <p class="profile-links"><a href="https://researchmap.jp/w_yoshida">researchmap</a> <a href="https://scholar.google.co.jp/citations?user=aHHzHhgAAAAJ&amp;hl=ja">Google Scholar</a> <a href="https://orcid.org/0009-0005-0206-3253">ORCID</a></p>
   <dl>
     <div><dt>生まれ</dt><dd>1993年　山口県</dd></div>
     <div><dt>メール</dt><dd>yoshida-wataru[*]ipss.go.jp<small>[*]を@に置きかえてください</small></dd></div>
