@@ -69,8 +69,9 @@ h1, h2, h3 { font-family: var(--serif); line-height: 1.5; text-wrap: pretty; }
 
 .profile-card { padding-bottom: 1.5rem; }
 .body .profile-card p { margin: 0; }
-.body .profile-card .name { font: 700 1.9rem/1.4 var(--serif); }
+.body .profile-card .name { font: 700 2.6rem/1.35 var(--serif); }
 .profile-card .name span { margin-left: 1rem; font: 400 1.05rem/1.4 var(--sans); color: var(--sub); white-space: nowrap; }
+.body .profile-card .profile-links { margin-top: .6rem; display: flex; flex-wrap: wrap; gap: .2rem 1.5rem; }
 .profile-card dl { margin: 1.25rem 0; }
 .profile-card dl div { display: flex; gap: 1.5rem; padding: .55rem 0; border-top: 1px solid var(--line); }
 .profile-card dl div:last-child { border-bottom: 1px solid var(--line); }
